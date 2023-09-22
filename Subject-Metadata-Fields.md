@@ -2,7 +2,7 @@
 
 ### **`sex`** 
 
-**Based on caDSR CDE 6343385 v1.00, [Link](https://cadsr.cancer.gov/onedata/dmdirect/NIH/NCI/CO/CDEDD?filter=CDEDD.ITEM_ID=6343385%20and%20ver_nr=1))**
+**Formal Name: `caDSR CDE 6343385 v1.00` ([Link](https://cadsr.cancer.gov/onedata/dmdirect/NIH/NCI/CO/CDEDD?filter=CDEDD.ITEM_ID=6343385%20and%20ver_nr=1))**
  
 This metadata element is defined by the caDSR as "Sex of the subject as determined by the investigator." In particular, this field does not dictate the time period: whether it represents sex at birth, sex at sample collection, or any other determined time point. Further, the descriptions for `F` and `M` suggest that this term can represent either biological sex, culture gender roles, or both. Thus, this field cannot be assumed to strictly represent biological sex. At present, the recommendation from the federation during our group discussion was to make this a singular field for each subject, as no one collected multiple values for sex—this is still open to feedback.
 
@@ -17,7 +17,7 @@ The following values are considered permissible values:
 
 ### **`race`** 
 
-**Based on caDSR CDE 2192199 v1.00, [Link](https://cadsr.cancer.gov/onedata/dmdirect/NIH/NCI/CO/CDEDD?filter=CDEDD.ITEM_ID=2192199%20and%20ver_nr=1))**
+**Formal Name: `caDSR CDE 2192199 v1.00` ([Link](https://cadsr.cancer.gov/onedata/dmdirect/NIH/NCI/CO/CDEDD?filter=CDEDD.ITEM_ID=2192199%20and%20ver_nr=1))**
  
 This metadata element is defined by the caDSR as "The text for reporting information about race based on the Office of Management and Budget (OMB) categories.". Upon examination of the large number of projects using the term, it appears to be the preferred term for the general concept of race. This field was recommended to be represented as an array of multiple values by the federation during our group discussion.
 
@@ -34,7 +34,7 @@ This metadata element is defined by the caDSR as "The text for reporting informa
 
 ### **`ethnicity`** 
 
-**Based on caCSR CDE 2192217 v2.00, [Link](https://cadsr.cancer.gov/onedata/dmdirect/NIH/NCI/CO/CDEDD?filter=CDEDD.ITEM_ID=2192217%20and%20ver_nr=2.0))**
+**Formal Name: `caCSR CDE 2192217 v2.00` ([Link](https://cadsr.cancer.gov/onedata/dmdirect/NIH/NCI/CO/CDEDD?filter=CDEDD.ITEM_ID=2192217%20and%20ver_nr=2.0))**
 
 This metadata element is defined by the caDSR as "The text for reporting information about ethnicity based on the Office of Management and Budget (OMB) categories." Upon examination of the large number of projects using the term, it appears to be the preferred term for the general concept of ethnicity.  At present, the recommendation from the federation during our group discussion was to make this a singular field for each subject, as no one collected multiple values for sex and the options appeared to be mutually exclusive—this is still open to feedback.
 
@@ -49,6 +49,6 @@ This metadata element is defined by the caDSR as "The text for reporting informa
 
 ### **`identifiers`**
 
-**Based on caDSR CDE 6380049 v1.00, [Link](https://cadsr.cancer.gov/onedata/dmdirect/NIH/NCI/CO/CDEDD?filter=CDEDD.ITEM_ID=6380049%20and%20ver_nr=1))**
+**Formal Name: `caDSR CDE 6380049 v1.00` ([Link](https://cadsr.cancer.gov/onedata/dmdirect/NIH/NCI/CO/CDEDD?filter=CDEDD.ITEM_ID=6380049%20and%20ver_nr=1))**
 
 This metadata element is defined by the caDSR as "A unique subject identifier within a site and a study.". No permissible values are defined for this CDE.
