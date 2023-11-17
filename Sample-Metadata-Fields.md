@@ -48,5 +48,3 @@ This metadata element is defined by the caDSR as "The classification of a tumor 
 | `Primary` | A tumor at the original site of origin. | Primary tumor | 5189150 | C8509 | 02/23/2023 |
 | `Regional` | A disease or condition that extends beyond the site and spreads into adjacent tissues and regional lymph nodes. | Regional Disease | 2971661 | C41844 | 02/23/2023 |
 | `Unknown` | Not known, not observed, not recorded, or refused. | Unknown | 4266671 | C17998 | 02/23/2023 |
-
-
