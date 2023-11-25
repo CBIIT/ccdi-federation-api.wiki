@@ -11,7 +11,7 @@ This metadata element is defined by the caDSR as "The stage or period of an indi
 | `Unknown` | Not known, not observed, not recorded, or refused. | Unknown | 4266671 | C17998 | 03/09/2023 |
 | `Initial Diagnosis` | The first diagnosis of the individual's condition. | Initial Diagnosis | 8002761 | C156813 | 12/27/2022 |
 | `Progression` | The worsening of a disease over time | Disease Progression | 2816916 | C17747 | 2/27/2022 |
-| `Refactory` | Not responding to treatment. | Refractory | 2566882 | C38014 | 12/27/2022 |
+| `Refractory` | Not responding to treatment. | Refractory | 2566882 | C38014 | 12/27/2022 |
 | `Relapse` | The return of a disease after a period of remission. | Recurrent Disease | 3828963 | C38155 | 12/27/2022 |
 | `Relapse/Progression` | Either the return of the disease or the progression of the disease. | Disease Relapse/Progression | 12217248 | C174991 | 12/27/2022 |
 
