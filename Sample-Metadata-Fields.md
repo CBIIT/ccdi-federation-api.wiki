@@ -1,3 +1,15 @@
+### **`age_at_diagnosis`**
+
+The approximate age of diagnosis in days.
+
+* When the age at diagnosis is collected by the source server in days, the
+number of days is reported directly.
+* When the age at diagnosis is collected by the source server in years, the
+number of years is multiplied by 365.25 to arrive at an approximate number
+of days.
+
+
+
 ### **`disease_phase`**
 
 **Formal Name: `caDSR CDE 12217251 v1.00`** ([Link](https://cadsr.cancer.gov/onedata/dmdirect/NIH/NCI/CO/CDEDD?filter=CDEDD.ITEM_ID=12217251%20and%20ver_nr=1))
@@ -48,3 +60,23 @@ This metadata element is defined by the caDSR as "The classification of a tumor 
 | `Primary` | A tumor at the original site of origin. | Primary tumor | 5189150 | C8509 | 02/23/2023 |
 | `Regional` | A disease or condition that extends beyond the site and spreads into adjacent tissues and regional lymph nodes. | Regional Disease | 2971661 | C41844 | 02/23/2023 |
 | `Unknown` | Not known, not observed, not recorded, or refused. | Unknown | 4266671 | C17998 | 02/23/2023 |
+
+
+### **`tumor_tissue_morphology`**
+
+**Formal Name: `caDSR CDE 11326261 v1.00`** ([Link](https://cadsr.cancer.gov/onedata/dmdirect/NIH/NCI/CO/CDEDD?filter=CDEDD.ITEM_ID=11326261%20and%20ver_nr=1))
+
+This metadata element is defined by the caDSR as "The microscopic anatomy of normal and abnormal cells and tissues of the specimen as captured in the morphology codes of the International Classification of Diseases for Oncology, 3rd Edition (ICD-O-3)."
+
+* **icd_o_3.** The ICD-O-3 code.
+
+
+### **`age_at_collection`**
+
+The approximate age of collection in days.
+
+* When the age at collection is collected by the source server in days, the
+number of days is reported directly.
+* When the age at collection is collected by the source server in years, the
+number of years is multiplied by 365.25 to arrive at an approximate number
+of days.
