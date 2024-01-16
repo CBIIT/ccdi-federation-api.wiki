@@ -53,3 +53,29 @@ This metadata element is defined by the caDSR as "A unique subject identifier wi
 
 * **namespace.** The namespace of the identifier.
 * **name.** The name of the identifier.
+
+
+### **`vital_status`**
+
+**Formal Name: `caDSR CDE 2847330 v1.00`** ([Link](https://cadsr.cancer.gov/onedata/dmdirect/NIH/NCI/CO/CDEDD?filter=CDEDD.ITEM_ID=2847330%20and%20ver_nr=1))
+
+This metadata element is defined by the caDSR as "The response to a question that describes a participant's survival status."
+
+| Permissible Value | Description | VM Long Name | VM Public ID | Concept Code | Begin Date |
+|:-- | -- | -- | -- | -- | -- |
+| `Not reported` | Not provided or available. | Not Reported | 2572231 | C43234 | 12/29/2020 |
+| `Alive` | Showing characteristics of life; displaying signs of life. | Alive | 2580948 | C37987 | 03/09/2009 |
+| `Dead` | The absence of life or state of being dead. | Death | 2847328 | C28554 | 03/09/2009 |
+| `Unknown` | Not known, not observed, not recorded, or refused. | Unknown | 2575365 | C17998 | 03/09/2009 |
+| `Unspecified` | Not stated explicitly or in detail. | Unspecified | 2573360 | C38046 | 03/09/2009 |
+
+
+### **`age_at_vital_status`**
+
+The approximate age at vital status in days.
+
+* When the age at vital status is collected by the source server in days,
+the number of days is reported directly.
+* When the age at vital status is collected by the source server in years,
+the number of years is multiplied by 365.25 to arrive at an approximate
+number of days.
