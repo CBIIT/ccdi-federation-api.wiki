@@ -11,7 +11,6 @@ This metadata element is defined by the caDSR as "Sex of the subject as determin
 | `M` | A person who belongs to the sex that normally produces sperm. The term is used to indicate biological sex distinctions, cultural gender role distinctions, or both. | Male | 2567171 | C20197 | 06/27/2018 |
 | `UNDIFFERENTIATED` | A person (one of unisexual specimens) who is born with genitalia and/or secondary sexual characteristics of indeterminate sex, or which combine features of both sexes. | Intersex | 2575558 | C45908 | 06/27/2018 |
 
-
 ### **`race`**
 
 **Formal Name: `caDSR CDE 2192199 v1.00`** ([Link](https://cadsr.cancer.gov/onedata/dmdirect/NIH/NCI/CO/CDEDD?filter=CDEDD.ITEM_ID=2192199%20and%20ver_nr=1))
@@ -29,7 +28,6 @@ This metadata element is defined by the caDSR as "The text for reporting informa
 | `Asian` | A person having origins in any of the original peoples of the Far East, Southeast Asia, or the Indian subcontinent, including for example, Cambodia, China, India, Japan, Korea, Malaysia, Pakistan, the Philippine Islands, Thailand, and Vietnam. (OMB) | Asian | 2572233 | C41260 | 05/31/2002 |
 | `White` | Denotes person with European, Middle Eastern, or North African ancestral origin who identifies, or is identified, as White. | White | 2572236 | C41261 | 05/31/2002 |
 
-
 ### **`ethnicity`**
 
 **Formal Name: `caDSR CDE 2192217 v2.00`** ([Link](https://cadsr.cancer.gov/onedata/dmdirect/NIH/NCI/CO/CDEDD?filter=CDEDD.ITEM_ID=2192217%20and%20ver_nr=2))
@@ -44,16 +42,11 @@ This metadata element is defined by the caDSR as "The text for reporting informa
 | `Unknown` | Not known, not observed, not recorded, or refused. | Unknown | 2572577 | C17998 | 07/09/2002 |
 | `Not reported` | Not provided or available. | Not Reported | 2572578 | C43234 | 10/16/2003 |
 
-
 ### **`identifiers`**
 
 **Formal Name: `caDSR CDE 6380049 v1.00`** ([Link](https://cadsr.cancer.gov/onedata/dmdirect/NIH/NCI/CO/CDEDD?filter=CDEDD.ITEM_ID=6380049%20and%20ver_nr=1))
 
 This metadata element is defined by the caDSR as "A unique subject identifier within a site and a study.". No permissible values are defined for this CDE.
-
-* **namespace.** The namespace of the identifier.
-* **name.** The name of the identifier.
-
 
 ### **`vital_status`**
 
@@ -68,7 +61,6 @@ This metadata element is defined by the caDSR as "The response to a question tha
 | `Dead` | The absence of life or state of being dead. | Death | 2847328 | C28554 | 03/09/2009 |
 | `Unknown` | Not known, not observed, not recorded, or refused. | Unknown | 2575365 | C17998 | 03/09/2009 |
 | `Unspecified` | Not stated explicitly or in detail. | Unspecified | 2573360 | C38046 | 03/09/2009 |
-
 
 ### **`age_at_vital_status`**
 
