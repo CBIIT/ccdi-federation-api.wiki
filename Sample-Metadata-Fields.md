@@ -8,6 +8,26 @@ number of days is reported directly.
 number of years is multiplied by 365.25 to arrive at an approximate number
 of days.
 
+### **`diagnosis`**
+
+The diagnosis for a [`Sample`](crate::Sample).
+
+This value can be any permissible diagnosis in v1.7.2 of the CCDI Submission
+Template. These values are from the value set **diagnosis_classification**
+found in the 'Terms and Value Sets' tab from the [CCDI Submission Template
+v1.7.2].
+
+To facilitate quick access to these values, we have provided a slimmed down
+spreadsheet containing the valid diagnoses:
+
+1. Download the spreadsheet linked below titled
+'CCDI_Submission_Template_v1.7.2.diagnosis_values.xlsx'.
+2. The permissible values are found in column A of the 'diagnosis' tab,
+titled **diagnosis_category_term**
+
+[CCDI Submission Template v1.7.2]: https://github.com/CBIIT/ccdi-model/blob/682a99d93b66540bb880ce5899ba8096968a96cf/metadata-manifest/CCDI_Submission_Template_v1.7.2.xlsx
+[CCDI_Submission_Template_v1.7.2.diagnosis_values.xlsx]: https://cbiit.github.io/ccdi-federation-api/assets/CCDI_Submission_Template_v1.7.2.diagnosis_values.xlsx
+
 ### **`disease_phase`**
 
 **Formal Name: `caDSR CDE 12217251 v1.00`** ([Link](https://cadsr.cancer.gov/onedata/dmdirect/NIH/NCI/CO/CDEDD?filter=CDEDD.ITEM_ID=12217251%20and%20ver_nr=1))
