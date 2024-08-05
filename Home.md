@@ -4,4 +4,4 @@ Welcome to the CCDI Federation Wiki! Here, you'll find details regarding how to 
 
 ## Joining the Federation
 
-If you're interested in officially becoming part of the Federation and having a source server indexed by the [NCI aggregator service](http://federation.ccdi.cancer.gov/api/v1), please follow the steps outlined on the [their wiki page](https://github.com/CBIIT/ccdi-federation-api-spec/wiki/Joining-the-Federation).
+If you're interested in officially becoming part of the Federation and having a source server indexed by the [NCI aggregator service](http://federation.ccdi.cancer.gov/api/v1/info), please follow the steps outlined on the [their wiki page](https://github.com/CBIIT/ccdi-federation-api-spec/wiki/Joining-the-Federation).
