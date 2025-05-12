@@ -185,21 +185,17 @@ This metadata element is defined by the caDSR as "The sample or material being s
 
 ### **`tissue_type`**
 
-**Formal Name: `caDSR CDE 5432687 v2.00`** ([Link](https://cadsr.cancer.gov/onedata/dmdirect/NIH/NCI/CO/CDEDD?filter=CDEDD.ITEM_ID=5432687%20and%20ver_nr=2))
+**Formal Name: `caDSR CDE 14688604 v1.00`** ([Link](https://cadsr.cancer.gov/onedata/dmdirect/NIH/NCI/CO/CDEDD?filter=CDEDD.ITEM_ID=14688604%20and%20ver_nr=1))
 
-This metadata element is defined by the caDSR as "Text term that represents a description of the kind of tissue collected with respect to disease status or proximity to tumor tissue."
+This metadata element is defined by the caDSR as "The category assigned to the cytologic atypia found in cellular molecules, cells, tissues, organs, body fluids, or body excretory products."
 
 | Permissible Value | Description | VM Long Name | VM Public ID | Concept Code | Begin Date |
 |:-- | -- | -- | -- | -- | -- |
-| `Not Reported` | Not provided or available. | Not Reported | 5612322 | C43234 | 10/03/2023 |
-| `Abnormal` | Deviating in any way from the state, position, structure, condition, behavior, or rule which is considered a norm. | Abnormal | 4265117 | C25401 | 08/25/2016 |
-| `Normal` | Being approximately average or within certain limits; conforming with or constituting a norm or standard or level or type or social norm. | Normal | 4494160 | C14165 | 08/25/2016 |
-| `Peritumoral` | Located in tissues surrounding a tumor. | Peritumoral | 4633527 | C119010 | 08/25/2016 |
-| `Tumor` | A tumor composed of atypical neoplastic, often pleomorphic cells that invade other tissues.  Malignant neoplasms usually metastasize to distant anatomic sites and may recur after excision.  The most common malignant neoplasms are carcinomas (adenocarcinomas or squamous cell carcinomas), Hodgkin's and non-Hodgkin's lymphomas, leukemias, melanomas, and sarcomas. | Malignant Neoplasm | 2749852 | C9305 | 8/25/2016 |
-| `Non-neoplastic` | An operation in which a term denies or inverts the meaning of another term or construction.: Exhibiting characteristics of independently proliferating cells, notably altered morphology, growth characteristics, and/or biochemical and molecular properties. | Non-Neoplastic | 5828001 | C25594:C45315 | 05/16/2017 |
-| `Unavailable` | The desired information is not available. | Unavailable | 5828000 | C126101 | 05/16/2017 |
-| `Unknown` | Not known, not observed, not recorded, or refused. | Unknown | 2572577 | C17998 | 05/16/2017 |
-| `Unspecified` | Not stated explicitly or in detail. | Unspecified | 2573360 | C38046 | 05/16/2017 |
+| `Not Reported` | Not provided or available. | Not Reported | 5612322 | C43234 | 01/18/2024 |
+| `Normal` | Tissue sample with cellular composition and architectural patterns expected for the particular anatomic site in which it belongs. There is no evidence of abnormal cellular infiltrates or tumor mass formation. | Normal Tissue Sample | 14741231 | C162623 | 01/31/2024 |
+| `Peritumoral` | A specimen comprised of morphologically normal tissue collected from the area immediately surrounding a tumor in an experimental subject. | Tumor-Adjacent Normal Specimen | 13332906 | C164032 | 01/18/2024 |
+| `Tumor` | A tissue sample, or entire tumor that is removed for microscopic examination. | Tumor Tissue | 3184945 | C18009 | 01/31/2024 |
+| `Unknown` | Not known, not observed, not recorded, or refused. | Unknown | 5682953 | C17998 | 05/16/2017 |
 
 ### **`tumor_classification`**
 
