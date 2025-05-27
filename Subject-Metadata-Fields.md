@@ -64,9 +64,7 @@ This metadata element is defined by the caDSR as "The response to a question tha
 
 ### **`age_at_vital_status`**
 
-**Formal Name: `caDSR CDE 12306025 v1.00`** ([Link](https://cadsr.cancer.gov/onedata/dmdirect/NIH/NCI/CO/CDEDD?filter=CDEDD.ITEM_ID=12306025%20and%20ver_nr=1))
-
-This metadata element is defined by the caDSR as "The age in days of the subject when the vitals measurement was taken.". No permissible values are defined for this CDE.
+The approximate age at vital status in days.
 
 * When the age at vital status is collected by the source server in days,
 the number of days is reported directly.
